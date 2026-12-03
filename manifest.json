@@ -1,5 +1,5 @@
 {
-  "name": "Tra Biển Báo Giao Thông — TVD Store",
+  "name": "Tra Biển Báo",
   "short_name": "Tra Biển Báo",
   "description": "Tra cứu nhanh biển báo giao thông đường bộ Việt Nam (QCVN 41:2024/BGTVT)",
   "start_url": "./index.html",
@@ -9,7 +9,29 @@
   "theme_color": "#14171c",
   "orientation": "portrait-primary",
   "icons": [
-    { "src": "icons/app-icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icons/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "icons/icon-a-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-a-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-a-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-a-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

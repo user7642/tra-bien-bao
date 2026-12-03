@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tra Biển Báo — TVD Store</title>
-<meta name="description" content="Tra cứu nhanh biển báo giao thông đường bộ Việt Nam theo QCVN 41:2024/BGTVT · build v5">
+<title>Tra Biển Báo — QCVN 41</title>
+<meta name="description" content="Tra cứu nhanh biển báo giao thông đường bộ Việt Nam theo QCVN 41:2024/BGTVT">
 <meta name="theme-color" content="#14171c">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icons/app-icon.png">
-<link rel="apple-touch-icon" href="icons/app-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-a-192.png">
+<link rel="apple-touch-icon" href="icons/icon-a-apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Tra Biển Báo">
 <style>
   :root{
     --ink:#14171c;
@@ -47,13 +48,7 @@
     display:flex; align-items:center; gap:10px;
     font-family:var(--font-display);
   }
-  .brand-mark{
-    width:38px; height:38px; border-radius:50%;
-    background:var(--sign-red); color:#fff;
-    display:flex; align-items:center; justify-content:center;
-    font-weight:800; font-size:13px; letter-spacing:0.5px;
-    border:3px solid #fff; flex:none;
-  }
+  .brand-mark{ width:40px; height:40px; flex:none; display:block;}
   .brand-text h1{
     margin:0; font-size:22px; font-weight:700; letter-spacing:0.3px; line-height:1;
     text-transform:uppercase;
@@ -190,6 +185,8 @@
 
   body.sheet-open{ overflow:hidden;}
 
+  .foot-links{ margin-top:10px;}
+  .foot-links a{ color:inherit; text-decoration:underline; display:inline-block; padding:6px 4px;}
   footer{ text-align:center; color:var(--muted); font-size:13px; padding:24px 16px 8px;}
   .foot-line{
     max-width:920px; margin:0 auto; padding:0 12px;
@@ -222,9 +219,10 @@
 
 <header class="top">
   <div class="brand">
-    <div class="brand-mark">TVD</div>
+    <svg class="brand-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#14375e"/><g transform="translate(50 50) scale(1) translate(-50 -50)"><circle cx="50" cy="35" r="15" fill="#fff" stroke="#c0272d" stroke-width="6"/><path d="M31 53L47 80H15Z" fill="#f4b400" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><circle cx="69" cy="68" r="15" fill="#1f5fa8" stroke="#fff" stroke-width="2.5"/><path d="M69 77V61M63 66l6-7 6 7" fill="none" stroke="#fff" stroke-width="3.5"/></g></svg>
     <div class="brand-text">
       <h1>Tra Biển Báo</h1>
+      <span>Theo QCVN 41:2024/BGTVT</span>
     </div>
   </div>
   <div class="search-row">
@@ -262,8 +260,10 @@
   </div>
 </div>
 
-<p class="foot-line">App được tạo ra để hỗ trợ khách hàng TVD Store tra cứu nhanh biển báo theo QCVN 41:2024/BGTVT, không thay thế văn bản quy chuẩn gốc. Nếu phát hiện sai sót, xin gửi góp ý về: <a href="mailto:trvndng@mail.com" style="color:var(--muted);">trvndng@mail.com</a> để được cập nhật kịp thời.</p>
-<footer><p class="foot-line">© <a href="https://shopee.vn/vndng" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline;">TVD Store</a> — Poster dán tường biển báo giao thông · Cài app này về máy để tra offline</p></footer>
+<footer>
+  <p class="foot-line">Ứng dụng do TVD Store phát triển, không phải ứng dụng của cơ quan nhà nước. Nội dung mang tính tham khảo, không thay thế văn bản gốc.</p>
+  <p class="foot-line foot-links"><span id="install-link"><a href="huong-dan-cai-dat.html">Hướng dẫn cài app</a> · </span><a href="mailto:trvndng@mail.com?subject=B%C3%A1o%20sai%20s%C3%B3t%20-%20Tra%20Bi%E1%BB%83n%20B%C3%A1o">Báo sai sót</a> · <a href="https://shopee.vn/vndng" target="_blank" rel="noopener">TVD Store</a></p>
+</footer>
 
 <script src="data.js"></script>
 <script src="details.js"></script>
@@ -553,6 +553,10 @@ searchInput.addEventListener('input', () => {
 });
 
 // ---------- PWA install ----------
+// đang chạy dưới dạng app đã cài thì ẩn link hướng dẫn
+if(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true){
+  document.getElementById('install-link').hidden = true;
+}
 if('serviceWorker' in navigator){
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js').catch(()=>{});
