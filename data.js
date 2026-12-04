@@ -30,12 +30,12 @@ const SIGN_DATA = {
       },
       {
         "code": "P.104",
-        "name": "Cấm xe môtô",
+        "name": "Cấm xe máy",
         "img": "icons/cam/P.104.png"
       },
       {
         "code": "P.105",
-        "name": "Cấm xe ôtô và xe môtô",
+        "name": "Cấm xe ô tô và xe máy",
         "img": "icons/cam/P.105.png"
       },
       {
@@ -125,7 +125,7 @@ const SIGN_DATA = {
       },
       {
         "code": "P.114",
-        "name": "Cấm xe súc vật kéo",
+        "name": "Cấm xe vật nuôi kéo",
         "img": "icons/cam/P.114.png"
       },
       {
@@ -135,7 +135,7 @@ const SIGN_DATA = {
       },
       {
         "code": "P.116",
-        "name": "Hạn chế tải trọng trục xe",
+        "name": "Hạn chế tải trọng trên trục xe",
         "img": "icons/cam/P.116.png"
       },
       {
@@ -145,7 +145,7 @@ const SIGN_DATA = {
       },
       {
         "code": "P.118",
-        "name": "Hạn chế chiều ngang",
+        "name": "Hạn chế chiều ngang xe",
         "img": "icons/cam/P.118.png"
       },
       {
@@ -235,12 +235,12 @@ const SIGN_DATA = {
       },
       {
         "code": "P.127b",
-        "name": "Biển ghép tốc độ tối đa cho phép trên từng làn đường theo biển đường",
+        "name": "Biển ghép tốc độ tối đa cho phép trên từng làn đường",
         "img": "icons/cam/P.127b.png"
       },
       {
         "code": "P.127c",
-        "name": "Biển ghép tốc độ tối đa cho phép theo phương tiện",
+        "name": "Biển ghép tốc độ tối đa cho phép theo phương tiện, trên từng làn đường",
         "img": "icons/cam/P.127c.png"
       },
       {
@@ -386,17 +386,17 @@ const SIGN_DATA = {
       },
       {
         "code": "R.302a",
-        "name": "Hướng đi phải theo cho các phương tiện giao thông",
+        "name": "Hướng phải đi vòng chướng ngại vật",
         "img": "icons/hieu-lenh/R.302a.png"
       },
       {
         "code": "R.302b",
-        "name": "Hướng đi phải theo cho các phương tiện giao thông",
+        "name": "Hướng phải đi vòng chướng ngại vật",
         "img": "icons/hieu-lenh/R.302b.png"
       },
       {
         "code": "R.302c",
-        "name": "Hướng đi phải theo cho các phương tiện giao thông",
+        "name": "Hướng phải đi vòng chướng ngại vật",
         "img": "icons/hieu-lenh/R.302c.png"
       },
       {
@@ -626,7 +626,7 @@ const SIGN_DATA = {
       },
       {
         "code": "R.412p",
-        "name": "Kết thúc làn đường theo xe đạp",
+        "name": "Kết thúc làn đường dành cho xe đạp",
         "img": "icons/hieu-lenh/R.412p.png"
       },
       {
@@ -666,7 +666,7 @@ const SIGN_DATA = {
       },
       {
         "code": "R.E9d",
-        "name": "Tốc độ tối đa trong khu vực",
+        "name": "Hạn chế tốc độ tối đa trong khu vực",
         "img": "icons/hieu-lenh/R.E9d.png"
       },
       {
@@ -686,7 +686,7 @@ const SIGN_DATA = {
       },
       {
         "code": "R.E10d",
-        "name": "Hết tốc độ tối đa trong khu vực",
+        "name": "Hết hạn chế tốc độ tối đa trong khu vực",
         "img": "icons/hieu-lenh/R.E10d.png"
       },
       {
@@ -856,9 +856,9 @@ const SIGN_DATA = {
         "img": "icons/nguy-hiem/W.210.png"
       },
       {
-        "code": "W.211a",
+        "code": "W.211",
         "name": "Giao nhau với đường sắt không có rào chắn",
-        "img": "icons/nguy-hiem/W.211a.png"
+        "img": "icons/nguy-hiem/W.211.png"
       },
       {
         "code": "W.212",
@@ -1032,7 +1032,7 @@ const SIGN_DATA = {
       },
       {
         "code": "W.237",
-        "name": "Cầu vòng",
+        "name": "Cầu vồng",
         "img": "icons/nguy-hiem/W.237.png"
       },
       {
@@ -1061,7 +1061,7 @@ const SIGN_DATA = {
         "img": "icons/nguy-hiem/W.241.png"
       },
       {
-        "code": "W.242",
+        "code": "W.242a",
         "name": "Nơi đường sắt giao vuông góc với đường bộ",
         "img": "icons/nguy-hiem/W.242.png"
       },
@@ -1112,12 +1112,12 @@ const SIGN_DATA = {
       },
       {
         "code": "W.246c",
-        "name": "Chú ý xe đổ",
+        "name": "Chú ý chướng ngại vật - Vòng tránh sang bên phải",
         "img": "icons/nguy-hiem/W.246c.png"
       },
       {
         "code": "W.247",
-        "name": "Chú ý xe đổ",
+        "name": "Chú ý xe đỗ",
         "img": "icons/nguy-hiem/W.247.png"
       }
     ]
